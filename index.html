@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculadora de transporte</title>
+</head>
+
+
+<body>
+  <h1>CALCULO DE BUSES </h1>
+
+    <script>
+        let nombre = prompt("escribe tu nombre:");
+        let tipo = parseInt(prompt("selecciona tu tipo de transporte:1-bus urbano,2 metro,3 taxi,4 intermunicipal"));
+        let condicion = parseInt(prompt("selecciona tu condicion :1-estudiante,2 adulto mayor,3 ninguna"));
+        let valorbasedelpasaje;
+        let tipotexto;
+        let descuento = 0;
+        let condiciontexto;
+        let valorfinal;
+       
+        switch (tipo){
+            case 1:
+            valorbasedelpasaje = 2500;
+            tipotexto = "bus urbano";
+            document.body.style.color = "purple"
+            break;
+          
+            case 2:
+                valorbasedelpasaje = 2800;
+                tipotexto = "metro";
+                document.body.style.color = "blue"
+                break;
+
+            case 3:
+                valorbasedelpasaje = 5000;
+                tipotexto = "taxi";
+                 document.body.style.color = "orange"
+                break;
+
+            case 4:
+                 valorbasedelpasaje = 10000;
+                 tipotexto = "intermunicipal";
+                 document.body.style.color = "yellow"
+                 
+                 break;
+            
+                 default:
+                    alert("opcion no valida")        
+
+        }
+
+        if (condicion === 1){
+            descuento = 0.20;
+            condiciontexto = "Estudiante(20% descuento)";
+        } else if (condicion === 2){
+            descuento = 0.30;
+            condiciontexto = "adulto mayor (30% descuento)";
+        }else{
+            descuento = 0
+            condiciontexto = "ninguna ( lo siento, no ienes descuento)";
+
+        }
+       
+        valorfinal = valorbasedelpasaje - (valorbasedelpasaje * descuento);
+       
+      console.log ("HOLA,"+nombre);
+       console.log("tu transporte utilizado es"+tipotexto);
+       console.log("tu condicion es:"+condiciontexto);
+       console.log("el valor del pasaje es:"+valorbasedelpasaje);
+       console.log("tu descuento fue:"+descuento);
+       console.log("el valor final de tu pasaje es:"+valorfinal);
+       
+       
+       
+       document.write("HOLA,"+ nombre);
+       document.write("tu transporte utilizado es"+tipotexto);
+       document.write("tu condicion es :"+condiciontexto);
+       document.write("el valor del pasaje es :"+valorbasedelpasaje);
+       document.write("tu descuento fue:"+descuento);
+       document.write("el valor final de tu pasaje es :"+valorfinal);
+
+    </script>
+    
+</body>
+</html>
